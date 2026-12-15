@@ -43,6 +43,15 @@ export function QuestionScreen({
   return (
     <section className="mx-auto flex min-h-[100dvh] w-full max-w-2xl flex-col justify-between px-5 py-7 sm:px-8 sm:py-10">
       <div>
+        {/* Top Branding */}
+        <div className="mb-5 flex justify-center">
+          <img
+            src="/logo/rareminds-logo.png"
+            alt="Rareminds"
+            className="h-10 w-auto object-contain sm:h-12"
+          />
+        </div>
+
         {/* Top Meta & Progress */}
         <div className="flex items-center justify-between text-xs">
           <span className="font-semibold tracking-[0.18em] text-[#D7BA83] uppercase">
@@ -82,18 +91,16 @@ export function QuestionScreen({
                   aria-checked={isSelected}
                   disabled={isSubmitting}
                   onClick={() => onSelectAnswer(question.id, option.key)}
-                  className={`group flex min-h-[60px] w-full cursor-pointer items-start gap-3.5 rounded-xl border p-4 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F1D9A7] disabled:cursor-not-allowed disabled:opacity-65 ${
-                    isSelected
-                      ? 'border-[#D7BA83] bg-[#17263B] shadow-[0_0_0_1px_rgba(215,186,131,0.45),0_10px_24px_rgba(11,20,36,0.45)]'
-                      : 'border-[#34445A] bg-[#17263B]/65 hover:border-[#D7BA83]/55 hover:bg-[#17263B]'
-                  }`}
+                  className={`group flex min-h-[60px] w-full cursor-pointer items-start gap-3.5 rounded-xl border p-4 text-left transition-all duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F1D9A7] disabled:cursor-not-allowed disabled:opacity-65 ${isSelected
+                    ? 'border-[#D7BA83] bg-[#17263B] shadow-[0_0_0_1px_rgba(215,186,131,0.45),0_10px_24px_rgba(11,20,36,0.45)]'
+                    : 'border-[#34445A] bg-[#17263B]/65 hover:border-[#D7BA83]/55 hover:bg-[#17263B]'
+                    }`}
                 >
                   <span
-                    className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold transition-colors ${
-                      isSelected
-                        ? 'bg-[#D7BA83] text-[#0B1424]'
-                        : 'border border-[#34445A] bg-[#101D30] text-[#D7BA83] group-hover:border-[#D7BA83]/60'
-                    }`}
+                    className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold transition-colors ${isSelected
+                      ? 'bg-[#D7BA83] text-[#0B1424]'
+                      : 'border border-[#34445A] bg-[#101D30] text-[#D7BA83] group-hover:border-[#D7BA83]/60'
+                      }`}
                   >
                     {isSelected ? <Check className="h-4 w-4 stroke-[2.5]" /> : option.key}
                   </span>

@@ -65,7 +65,7 @@ export function RegistrationScreen({
     <section className="animate-fade-slide-up mx-auto flex min-h-[100dvh] w-full max-w-xl flex-col justify-between px-5 py-7 sm:px-8 sm:py-10">
       <div>
         {/* Top bar */}
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-3">
           <button
             type="button"
             onClick={onBack}
@@ -74,6 +74,11 @@ export function RegistrationScreen({
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             <span>Back</span>
           </button>
+          <img
+            src="/logo/rareminds-logo.png"
+            alt="Rareminds"
+            className="h-10 w-auto object-contain sm:h-12"
+          />
           <span className="text-xs font-semibold tracking-[0.22em] text-[#D7BA83] uppercase">
             ANTARDRISTI
           </span>

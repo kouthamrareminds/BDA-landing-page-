@@ -36,8 +36,8 @@ const RESULT_STORAGE_KEY = 'antardristi_result_v1';
 const DEFAULT_PARTICIPANT: ParticipantInfo = {
   fullName: '',
   email: '',
-  contactNumber: '+91 ',
-  organisation: 'Bangalore Development Authority',
+  contactNumber: '',
+  organisation: '',
 };
 
 function generateUuid(): string {

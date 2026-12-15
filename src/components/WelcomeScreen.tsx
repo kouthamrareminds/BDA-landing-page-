@@ -14,7 +14,7 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
           <img
             src="/logo/rareminds-logo.png"
             alt="Rareminds"
-            className="h-8 w-auto object-contain sm:h-9"
+            className="h-12 w-auto object-contain sm:h-14"
           />
         </div>
 

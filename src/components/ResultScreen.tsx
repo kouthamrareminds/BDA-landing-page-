@@ -36,7 +36,7 @@ export function ResultScreen({
           <img
             src="/logo/rareminds-logo.png"
             alt="Rareminds"
-            className="h-7 w-auto object-contain sm:h-8"
+            className="h-12 w-auto object-contain sm:h-14"
           />
           <p className="mt-4 text-xs font-semibold tracking-[0.22em] text-[#D7BA83] uppercase">
             ANTARDRISTI • THE HUMAN SIDE OF LEADERSHIP
@@ -127,9 +127,8 @@ export function ResultScreen({
                     <div className="flex items-center gap-2.5">
                       <LeadershipIcon type={key} color={profile.color} size={18} />
                       <span
-                        className={`font-medium ${
-                          isTop ? 'text-[#F8FAFC]' : 'text-[#BCC8D8]'
-                        }`}
+                        className={`font-medium ${isTop ? 'text-[#F8FAFC]' : 'text-[#BCC8D8]'
+                          }`}
                       >
                         {profile.name}
                       </span>
