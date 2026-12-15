@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #0B1424;
+    --bg-secondary: #101D30;
+    --bg-card: #17263B;
+    --gold-primary: #D7BA83;
+    --gold-light: #F1D9A7;
+    --text-primary: #F8FAFC;
+    --text-secondary: #BCC8D8;
+    --border-subtle: #34445A;
+    --listener: #279B89;
+    --clarifier: #527CC7;
+    --connector: #9672C3;
+    --mobiliser: #CD9440;
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0B1424;
+    color: #F8FAFC;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #0B1424;
+    color: #F8FAFC;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  }
+}
+
+/* Subtle executive geometric background */
+.bg-executive-grid {
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(215, 186, 131, 0.08) 0%, transparent 55%),
+    radial-gradient(circle at 85% 85%, rgba(82, 124, 199, 0.06) 0%, transparent 45%),
+    linear-gradient(to right, rgba(52, 68, 90, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 68, 90, 0.12) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+}
+
+@keyframes compass-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes compass-rotate-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-compass-slow {
+  animation: compass-rotate 48s linear infinite;
+}
+
+.animate-compass-reverse {
+  animation: compass-rotate-reverse 64s linear infinite;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 4s ease-in-out infinite;
+}
+
+.animate-fade-slide-up {
+  animation: fade-slide-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-compass-slow,
+  .animate-compass-reverse,
+  .animate-pulse-soft,
+  .animate-fade-slide-up {
+    animation: none !important;
+    transition: none !important;
+  }
+}
